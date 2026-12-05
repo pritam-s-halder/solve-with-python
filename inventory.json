@@ -1,0 +1,30 @@
+{
+  "bread": {
+    "name": "bread",
+    "category": "dairy",
+    "expiry": "22-12-26",
+    "price": 50.0,
+    "quantity": 12
+  },
+  "spinach": {
+    "name": "spinach",
+    "category": "vegetables",
+    "expiry": "19-12-26",
+    "price": 40.0,
+    "quantity": 7
+  },
+  "mandarins": {
+    "name": "mandarins",
+    "category": "fruits",
+    "expiry": "17-12-26",
+    "price": 100.0,
+    "quantity": 6
+  },
+  "cheese": {
+    "name": "cheese",
+    "category": "dairy",
+    "expiry": "17-12-26",
+    "price": 180.0,
+    "quantity": 7
+  }
+}
